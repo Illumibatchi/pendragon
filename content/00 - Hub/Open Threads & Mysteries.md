@@ -10,6 +10,9 @@
 - **Pevensey massacre:** [[King Ælle of Sussex|Ælle]] and [[Cissa]] have taken [[Pevensey]] and sacrificed its people to Wotan while British forces were tied up in Cornwall. *(Source: [[Session 041 - The Feast at Caer Lloyw and the Poisoned Boon]])*
 - **York/Malahaut alliance and Saxon ambush:** Logres’s proposed aid to Malahaut remains unresolved. Saxon delegates from multiple regions appeared pleased with the restrictive terms, then a large Saxon force ambushed Roderick’s party. The coordination, objective, and political meaning remain unknown. *(Source: [[Session 044 - The York Mission and the Saxon Ambush]])*
 - **Octa and Eosa at large:** The northern Saxon kings escaped imprisonment and are drawing volunteers toward their strongholds. *(Source: [[Session 044 - The York Mission and the Saxon Ambush]])*
+- **Uther’s poisoning:** Uther appeared poisoned at Londinium, recovered, and Badan was executed after Liam planted a vial on him. The actual poisoner, motive, and whether Badan was truly involved remain unresolved. *(Source: [[Session 045 - The Poisoned King and the Sussex Job]])*
+- **Sussex job:** The party is planning a possible operation against Ælle and Cissa at Pevensey, potentially kidnapping Ælle for ransom. No raid, kidnapping, troop purchase, or ransom has occurred. *(Source: [[Session 045 - The Poisoned King and the Sussex Job]])*
+- **King Canan and the Irish alliance:** Canan’s powerful confederation is a possible ally, but its relationship to Logres remains untested. *(Source: [[Session 045 - The Poisoned King and the Sussex Job]])*
 
 ## Open threads / mysteries (in session order)
 

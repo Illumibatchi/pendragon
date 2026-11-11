@@ -184,3 +184,7 @@
 - **(493):** [[Uther Pendragon|Uther]] is distressed over the missing infant and seeks knights to bring [[Merlin]] back for betrayal. King Syagrius remains bitter toward Logres over the abandonment of Roman Gaul. *(Source: [[Session 044 - The York Mission and the Saxon Ambush]])*
 - **(493):** [[Count Roderick of Salisbury|Roderick]] travels to [[Eboracum (York)|York]] to negotiate Logres aid for [[King Brodin of Malahaut|Malahaut]]. The restrictive terms are not revised, leaving the alliance unresolved. *(Source: [[Session 044 - The York Mission and the Saxon Ambush]])*
 - **(493):** Saxon delegates appear pleased with the York negotiations, then a large Saxon force ambushes Roderick’s party. [[Millicent]] detects the attack, recovers Roderick with Brangolet, and the party kills or drives off the attackers. *(Source: [[Session 044 - The York Mission and the Saxon Ambush]])*
+
+## 494
+- **(494 / Spring):** Court at [[Londinium]] is disrupted by Uther’s severe illness and apparent poisoning. Uther recovers; Lord Mayor Badan fitz Eadric is tortured and executed after Liam plants a poison vial on him. *(Source: [[Session 045 - The Poisoned King and the Sussex Job]])*
+- **(494 / Spring):** Asterius calls for war against the Saxons, but Uther leaves without answering. The party begins planning a possible operation against Ælle and Cissa at [[Pevensey]], including a possible kidnapping for ransom; no expedition has begun. *(Source: [[Session 045 - The Poisoned King and the Sussex Job]])*

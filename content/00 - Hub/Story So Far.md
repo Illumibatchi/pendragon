@@ -223,3 +223,9 @@
 - Court at Silchester is unsettled by the missing infant, Uther’s hostility toward Merlin, and the escape of Octa and Eosa. King Pellinore is pursuing the Questing Beast.
 - Earl Roderick travels to York to negotiate Logres aid for Malahaut against the Saxons. The Centurion-King’s restrictive terms are not revised, and the alliance remains unresolved.
 - Saxon delegates appear pleased with the negotiations, then a large Saxon force ambushes Roderick’s party. Millicent detects the attack, rescues Roderick, and the party kills or drives off the attackers. *(See: [[Session 044 - The York Mission and the Saxon Ambush]])*
+
+## Year 494 - The Poisoned King and the Sussex Job (Session 045)
+- Court is held at Londinium while Uther is gravely ill and unable to conduct normal business. Rumors blame Merlin for Arthur’s disappearance and suggest Merlin may be working with the Saxons, but these remain unverified.
+- Asterius publicly calls for war after Roderick’s ambush; Uther leaves without answering. Drustin later diagnoses Uther as apparently poisoned, and the surgeons agree. Uther recovers.
+- Liam plants his poison vial on Lord Mayor Badan fitz Eadric and reports him to Brastias. The log records Badan’s torture and execution; the true poisoner and motive remain unresolved.
+- The party begins planning a possible Sussex operation against Ælle and Cissa at Pevensey, potentially kidnapping Ælle for ransom. No expedition has begun. *(See: [[Session 045 - The Poisoned King and the Sussex Job]])*

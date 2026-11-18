@@ -13,6 +13,9 @@
 - **Uther’s poisoning:** Uther appeared poisoned at Londinium, recovered, and Badan was executed after Liam planted a vial on him. The actual poisoner, motive, and whether Badan was truly involved remain unresolved. *(Source: [[Session 045 - The Poisoned King and the Sussex Job]])*
 - **Sussex job:** The party is planning a possible operation against Ælle and Cissa at Pevensey, potentially kidnapping Ælle for ransom. No raid, kidnapping, troop purchase, or ransom has occurred. *(Source: [[Session 045 - The Poisoned King and the Sussex Job]])*
 - **King Canan and the Irish alliance:** Canan’s powerful confederation is a possible ally, but its relationship to Logres remains untested. *(Source: [[Session 045 - The Poisoned King and the Sussex Job]])*
+- **Noviomagus raid aftermath:** The party has attacked a Dagonite festival and appears to have extracted Princess Elle. The final prisoner status, escape, casualties, and fate of the ritual remain unresolved. *(Source: [[Session 046 - The Noviomagus Festival Raid]])*
+- **Dagonite cult and fish-woman statue:** The high priestess, fish-like attendants, tentacles, coerced victims, and supernatural ritual at Noviomagus require investigation. *(Source: [[Session 046 - The Noviomagus Festival Raid]])*
+- **Eastern Saxon invasion:** Saxons have landed in the east and are raiding toward Saint Albans, creating a wider threat to the party’s route and to Logres. *(Source: [[Session 046 - The Noviomagus Festival Raid]])*
 
 ## Open threads / mysteries (in session order)
 

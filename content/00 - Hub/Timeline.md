@@ -188,3 +188,6 @@
 ## 494
 - **(494 / Spring):** Court at [[Londinium]] is disrupted by Uther’s severe illness and apparent poisoning. Uther recovers; Lord Mayor Badan fitz Eadric is tortured and executed after Liam plants a poison vial on him. *(Source: [[Session 045 - The Poisoned King and the Sussex Job]])*
 - **(494 / Spring):** Asterius calls for war against the Saxons, but Uther leaves without answering. The party begins planning a possible operation against Ælle and Cissa at [[Pevensey]], including a possible kidnapping for ransom; no expedition has begun. *(Source: [[Session 045 - The Poisoned King and the Sussex Job]])*
+
+- **(494 / Spring):** The party recruits roughly 15 knights and investigates a Dagonite festival at Noviomagus. Lorick reports brutal rituals involving coerced townspeople. *(Source: [[Session 046 - The Noviomagus Festival Raid]])*
+- **(494 / Spring):** The party assaults the festival while Ælle, Queen Judith, and Princess Elle are present. Millicent and Asterius emerge with their quarry, probably Princess Elle, as the Salisbury force charges the site. Final escape and prisoner status remain unresolved. *(Source: [[Session 046 - The Noviomagus Festival Raid]])*

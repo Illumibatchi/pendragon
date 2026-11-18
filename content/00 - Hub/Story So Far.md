@@ -229,3 +229,8 @@
 - Asterius publicly calls for war after Roderick’s ambush; Uther leaves without answering. Drustin later diagnoses Uther as apparently poisoned, and the surgeons agree. Uther recovers.
 - Liam plants his poison vial on Lord Mayor Badan fitz Eadric and reports him to Brastias. The log records Badan’s torture and execution; the true poisoner and motive remain unresolved.
 - The party begins planning a possible Sussex operation against Ælle and Cissa at Pevensey, potentially kidnapping Ælle for ransom. No expedition has begun. *(See: [[Session 045 - The Poisoned King and the Sussex Job]])*
+
+## Year 494 - The Noviomagus Festival Raid (Session 046)
+- The party recruits roughly 15 knights, investigates Noviomagus, and learns of a Dagonite festival involving coerced townspeople and brutal rituals. *(See: [[Session 046 - The Noviomagus Festival Raid]])*
+- The party assaults the festival while Ælle, Queen Judith, and Princess Elle are present. Millicent and Asterius emerge with their quarry, probably Princess Elle; final escape and prisoner status remain unresolved.
+- A Dagonite high priestess, fish-like attendants, a fish-woman statue, and emerging tentacles are witnessed during the assault. The Salisbury force charges the site as the log ends.

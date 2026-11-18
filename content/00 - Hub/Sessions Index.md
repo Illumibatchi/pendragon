@@ -46,5 +46,6 @@
 |  43 | 2026-10-14 |          492 | The Trial at Tintagel and Merlin’s Flight | [[Session 043 - The Trial at Tintagel and Merlin’s Flight]] |
 |  44 | 2026-10-21 |          493 | The York Mission and the Saxon Ambush | [[Session 044 - The York Mission and the Saxon Ambush]] |
 |  45 | 2026-10-28 |          494 | The Poisoned King and the Sussex Job | [[Session 045 - The Poisoned King and the Sussex Job]] |
+|  46 | 2026-11-11 |          494 | The Noviomagus Festival Raid | [[Session 046 - The Noviomagus Festival Raid]] |
 
 > I’ll maintain this table as we add sessions.

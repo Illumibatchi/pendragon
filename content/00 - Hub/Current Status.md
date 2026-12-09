@@ -1,6 +1,7 @@
-## Where we are now (end of [[Session 046 - The Noviomagus Festival Raid|Session 046]])
-The party has launched the Sussex operation at Noviomagus. After recruiting roughly 15 knights and learning of Saxon raids toward Saint Albans, the party investigated the festival at the Roman amphitheatre. Lorick, a survivor from Noviomagus, reported brutal Dagonite rituals involving townspeople and priestesses.
+## Where we are now (end of [[Session 048 - The Flight to Salisbury and the Longhouse Hag|Session 048]])
 
-The festival contained thousands of celebrants, an altar, a fish-woman statue, unwilling victims, and the Saxon royal family. A Dagonite high priestess arrived as tentacles emerged from the statue. The party attacked: Millicent reached Princess Elle, Asterius reached Ælle, Liam engaged Queen Judith, and Drustin fought a guard. The log ends with Millicent and Asterius emerging with their quarry, probably Princess Elle, while Aspara and Salisbury knights charge the site.
+The company escaped the mounted Saxons, survived the woodland longhouse encounter, and reached [[Salisbury]] to winter. [[King Ælle of Sussex|Ælle]] was last explicitly accounted for under guard at the longhouse. His arrival in Salisbury, any handoff, and ransom arrangements remain unconfirmed.
 
-The final escape, prisoner status, casualties, Geraint/Liam/Drustin’s condition, and the fate of the festival remain unresolved.
+[[Millicent]] took the longhouse treasure, [[Sir Geraint|Geraint]] kept a noblewoman’s brooch with unidentified arms, and [[Assterius]] suspects the treasure is cursed. Guinet’s final fate is unknown. Friars restored Geraint during the winter after he fell into madness at the longhouse.
+
+Patrik’s tally puts escort losses at two killed during the initial charge and three during the escape, with ten surviving. The party’s final wounds and the fates of Queen Judith, Princess Elle, the Dagon priestess, the unconscious sorceress, and the festival captives remain open.

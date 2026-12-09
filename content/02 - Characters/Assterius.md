@@ -83,3 +83,5 @@ flowchart TB
 - **(491)** — Courts and marries [[Squire Aspara|Aspara]] at/after the [[Caer Lloyw]] feast; [[Count Roderick of Salisbury|Roderick]] approves and offers major wedding patronage. *(Source: [[Session 041 - The Feast at Caer Lloyw and the Poisoned Boon]])*
 - **(492)** — Accused with the others in [[Sir Brastias]]’s treason case and takes advice from [[Sir Elad]] and [[Bishop Roger]]. *(Source: [[Session 042 - The Treason Summons at Tintagel and the Missing Heir]])*
 - **(491–492 / Winter)** — Conceives a son, [[Leo (son of Assterius and Aspara)|Leo]], with [[Squire Aspara|Aspara]]. *(Source: [[Session 042 - The Treason Summons at Tintagel and the Missing Heir]])*
+- **(494)** — Lands the last recorded spear strike against Guinet at the longhouse and suspects the recovered treasure is cursed. *(Source: [[Session 048 - The Flight to Salisbury and the Longhouse Hag]])*
+- **(494 / Winter)** — Wulfrun remains and improves, Bronte survives, and a male child is conceived. *(Source: [[Session 048 - The Flight to Salisbury and the Longhouse Hag]])*

@@ -1,6 +1,8 @@
 ---
 type: character
-kind: NPC (squire)
+kind: NPC (knight)
+aliases:
+  - Dame Aspara
 first_seen_session: 7
 first_seen_year: 481
 tags:
@@ -37,3 +39,4 @@ flowchart TB
 
 - **(491)** — Courted by [[Assterius]] after the [[Caer Lloyw]] feast; Roderick approves and sponsors the wedding, and she marries Assterius. *(Source: [[Session 041 - The Feast at Caer Lloyw and the Poisoned Boon]])*
 - **(491–492 / Winter)** — Conceives a son, [[Leo (son of Assterius and Aspara)|Leo]], with [[Assterius]]. *(Source: [[Session 042 - The Treason Summons at Tintagel and the Missing Heir]])*
+- **(494)** — Appears as Dame Aspara in the Foundry log and fights in the mounted escape from Noviomagus. *(Source: [[Session 048 - The Flight to Salisbury and the Longhouse Hag]])*

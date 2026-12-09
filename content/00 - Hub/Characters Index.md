@@ -140,7 +140,7 @@
 - [[King Cadwy of Summerland]]
 - [[Sir Leo]]
 - [[Sir Marius of Caerwent]]
-- [[Squire Aspara]] — Alanic/Sarmatian-connected court figure; marries [[Assterius]] with [[Count Roderick of Salisbury|Roderick]] sponsoring the wedding.
+- [[Squire Aspara|Dame Aspara]] — Alanic/Sarmatian knight who fought in the escape from Noviomagus. Married to [[Assterius]] with [[Count Roderick of Salisbury|Roderick]] sponsoring the wedding.
 - [[Squire Leo]]
 - [[Unnamed Messenger (Wells)]]
 - [[Lord of Wildenburg]] — revealed after death as one of the werewolves haunting [[Wildenburg]].

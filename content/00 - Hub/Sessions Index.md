@@ -47,5 +47,7 @@
 |  44 | 2026-10-21 |          493 | The York Mission and the Saxon Ambush | [[Session 044 - The York Mission and the Saxon Ambush]] |
 |  45 | 2026-10-28 |          494 | The Poisoned King and the Sussex Job | [[Session 045 - The Poisoned King and the Sussex Job]] |
 |  46 | 2026-11-11 |          494 | The Noviomagus Festival Raid | [[Session 046 - The Noviomagus Festival Raid]] |
+|  47 | 2026-11-18 |          494 | The Capture of Ælle and the Escape from Noviomagus | [[Session 047 - The Capture of Ælle and the Escape from Noviomagus]] |
+|  48 | 2026-11-25 |          494 | The Flight to Salisbury and the Longhouse Hag | [[Session 048 - The Flight to Salisbury and the Longhouse Hag]] |
 
 > I’ll maintain this table as we add sessions.

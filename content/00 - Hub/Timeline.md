@@ -191,3 +191,8 @@
 
 - **(494 / Spring):** The party recruits roughly 15 knights and investigates a Dagonite festival at Noviomagus. Lorick reports brutal rituals involving coerced townspeople. *(Source: [[Session 046 - The Noviomagus Festival Raid]])*
 - **(494 / Spring):** The party assaults the festival while Ælle, Queen Judith, and Princess Elle are present. Millicent and Asterius emerge with their quarry, probably Princess Elle, as the Salisbury force charges the site. Final escape and prisoner status remain unresolved. *(Source: [[Session 046 - The Noviomagus Festival Raid]])*
+
+- **(494 / Spring):** The raid continues through a chaotic melee. The party breaks the Saxon spear line and extracts with King Ælle. Queen Judith is apparently killed by Drustin’s critical spear strike, while Princess Elle is released. Mounted Saxons pursue the party as the log ends. *(Source: [[Session 047 - The Capture of Ælle and the Escape from Noviomagus]])*
+- **(494):** The party escapes the mounted Saxons and shelters in a woodland longhouse with [[King Ælle of Sussex|Ælle]] under guard. Patrik counts ten surviving mercenaries, with two killed in the initial charge and three during the escape. *(Source: [[Session 048 - The Flight to Salisbury and the Longhouse Hag]])*
+- **(494):** The company finds human skins and a noblewoman’s brooch in the longhouse and fights Damsel Guinet. [[Millicent]] takes the treasure, and [[Sir Geraint|Geraint]] keeps the brooch and succumbs to madness during the encounter. *(Source: [[Session 048 - The Flight to Salisbury and the Longhouse Hag]])*
+- **(494 / Winter):** The company winters in [[Salisbury]]. Friars restore Geraint after he wanders the forest prophesying. *(Source: [[Session 048 - The Flight to Salisbury and the Longhouse Hag]])*

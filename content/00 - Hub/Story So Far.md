@@ -1,4 +1,4 @@
-> A campaign recap linking the major arcs, mysteries, and political shifts. Updated through **Session 044**.
+> A campaign recap linking the major arcs, mysteries, and political shifts. Updated through **Session 048**.
 
 ## Year 480 - The early days: squires of Salisbury (Sessions 000-002)
 - The campaign opens in the **Uther Period** with a group of squires serving the household knights of **[[Count Roderick of Salisbury]]**. *(See: [[Session 000 - The Young Squires of Salisbury]])*
@@ -234,3 +234,11 @@
 - The party recruits roughly 15 knights, investigates Noviomagus, and learns of a Dagonite festival involving coerced townspeople and brutal rituals. *(See: [[Session 046 - The Noviomagus Festival Raid]])*
 - The party assaults the festival while Ælle, Queen Judith, and Princess Elle are present. Millicent and Asterius emerge with their quarry, probably Princess Elle; final escape and prisoner status remain unresolved.
 - A Dagonite high priestess, fish-like attendants, a fish-woman statue, and emerging tentacles are witnessed during the assault. The Salisbury force charges the site as the log ends.
+## Year 494 - The Capture of Ælle and the Escape from Noviomagus (Session 047)
+- The party fights through the festival and breaks the Saxon spear line, extracting King Ælle while mounted Saxons pursue them.
+- Drustin critically strikes Queen Judith with a spear; her death is strongly implied but awaits explicit confirmation. Millicent releases Princess Elle during the fight.
+- The party’s final safe arrival, casualties, ransom plan, and the fate of the Dagon priestess and festival remain unresolved. *(See: [[Session 047 - The Capture of Ælle and the Escape from Noviomagus]])*
+
+## Year 494 - The Flight to Salisbury and the Longhouse Hag (Session 048)
+- The knights escaped the Saxon pursuit and sheltered from a thunderstorm in a woodland longhouse. Ælle was still under guard there. The company reached [[Salisbury]] and wintered there, while Ælle’s final custody and ransom remain open.
+- Geraint uncovered a strange chamber, and a search revealed human skins and a noblewoman’s brooch. The party fought Damsel Guinet, and Millicent took the longhouse treasure. Geraint fell into madness during the fight and was restored by friars in the winter. *(Source: [[Session 048 - The Flight to Salisbury and the Longhouse Hag]])*

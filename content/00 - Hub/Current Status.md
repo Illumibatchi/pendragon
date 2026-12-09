@@ -1,7 +1,7 @@
-## Where we are now (end of [[Session 048 - The Flight to Salisbury and the Longhouse Hag|Session 048]])
+## Where we are now (end of [[Session 049 - Easter Court and the Battle of St. Albans|Session 049]])
 
-The company escaped the mounted Saxons, survived the woodland longhouse encounter, and reached [[Salisbury]] to winter. [[King Ælle of Sussex|Ælle]] was last explicitly accounted for under guard at the longhouse. His arrival in Salisbury, any handoff, and ransom arrangements remain unconfirmed.
+At Easter 495, the royal army marched from [[Sarum]] to [[St. Albans]]. Uther’s attempt to seize the open gate failed. Octa led the Saxon army out at dawn, and **Octa and [[Eosa “the Giant” Horsason|Eosa]] are hemming in [[Uther Pendragon|Uther]]** as the session ends. [[King Pellinore]] is fighting with the company. Drustin was wounded and unhorsed, then returned to the fight. The battle’s outcome and the party’s final injuries are unknown.
 
-[[Millicent]] took the longhouse treasure, [[Sir Geraint|Geraint]] kept a noblewoman’s brooch with unidentified arms, and [[Assterius]] suspects the treasure is cursed. Guinet’s final fate is unknown. Friars restored Geraint during the winter after he fell into madness at the longhouse.
+At Sarum, a coerced messenger brought a battleaxe and a letter asking [[King Ælle of Sussex|Ælle]]’s captors to return the writer’s father’s head. Ælle and Princess Elle appeared on the court map. Ælle was reported absent from the battlefield. His custody, the sender’s identity, and the disposition of the message remain open.
 
-Patrik’s tally puts escort losses at two killed during the initial charge and three during the escape, with ten surviving. The party’s final wounds and the fates of Queen Judith, Princess Elle, the Dagon priestess, the unconscious sorceress, and the festival captives remain open.
+[[Millicent]] offered [[Ygraine]] help with her missing son. Arthur’s whereabouts remain unknown.

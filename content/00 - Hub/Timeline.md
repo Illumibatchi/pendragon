@@ -196,3 +196,7 @@
 - **(494):** The party escapes the mounted Saxons and shelters in a woodland longhouse with [[King Ælle of Sussex|Ælle]] under guard. Patrik counts ten surviving mercenaries, with two killed in the initial charge and three during the escape. *(Source: [[Session 048 - The Flight to Salisbury and the Longhouse Hag]])*
 - **(494):** The company finds human skins and a noblewoman’s brooch in the longhouse and fights Damsel Guinet. [[Millicent]] takes the treasure, and [[Sir Geraint|Geraint]] keeps the brooch and succumbs to madness during the encounter. *(Source: [[Session 048 - The Flight to Salisbury and the Longhouse Hag]])*
 - **(494 / Winter):** The company winters in [[Salisbury]]. Friars restore Geraint after he wanders the forest prophesying. *(Source: [[Session 048 - The Flight to Salisbury and the Longhouse Hag]])*
+
+## 495
+- **(495 / Easter):** At court in [[Sarum]], a coerced messenger delivers a battleaxe and letter to Ælle’s captors. [[Assterius]] persuades [[King Pellinore]] to join the war. *(Source: [[Session 049 - Easter Court and the Battle of St. Albans]])*
+- **(495 / Easter):** The royal army finds [[St. Albans]] taken. Uther’s assault on the open gate fails, and Octa’s army comes out at dawn. In the field, Octa and [[Eosa “the Giant” Horsason|Eosa]] hem in Uther as the session ends. *(Source: [[Session 049 - Easter Court and the Battle of St. Albans]])*

@@ -12,3 +12,4 @@ A political/military power implicated in the conspiracy theory after Aurelius’
 
 ## Timeline
 - **490:** [[Lady Appleby]] says raiders from Malahaut killed her sons, leaving her household fearful and undefended. *(Source: [[Session 035 - The Battle of Tintagel and the Brownies of Appleby]])*
+- **(494)** — Elad reports that the northern Saxons have taken Malahaut and Lindsey. *(Source: [[Session 049 - Easter Court and the Battle of St. Albans]])*

@@ -68,3 +68,4 @@ flowchart TB
 
 - **(491)** — Receives the party at [[Castle Jagent]], hears that their spiritual quest was thwarted by Satan, fails a heavily penalized Loyalty (Uther), and frames his concern around preserving the [[House of Constantine|Bloodline of Constantine]]. *(Source: [[Session 038 - The Wedding Feast, the Whale Road, and the Siege of Jagent]])*
 - **(493)** — Serves as envoy to [[Eboracum (York)|York]] to negotiate aid for [[King Brodin of Malahaut|Malahaut]]. The restrictive terms remain unresolved, and Roderick is knocked down and targeted for capture in a subsequent Saxon ambush before the party recovers him. *(Source: [[Session 044 - The York Mission and the Saxon Ambush]])*
+- **(495 / Easter)** — At Sarum, tells [[Assterius]] that [[Lindsey]] fell the previous autumn and [[Duke Edaris of the March|Duke Edaris]] withdrew to Sarum. *(Source: [[Session 049 - Easter Court and the Battle of St. Albans]])*

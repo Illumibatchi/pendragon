@@ -1,4 +1,4 @@
-> A campaign recap linking the major arcs, mysteries, and political shifts. Updated through **Session 048**.
+> A campaign recap linking the major arcs, mysteries, and political shifts. Updated through **Session 049**.
 
 ## Year 480 - The early days: squires of Salisbury (Sessions 000-002)
 - The campaign opens in the **Uther Period** with a group of squires serving the household knights of **[[Count Roderick of Salisbury]]**. *(See: [[Session 000 - The Young Squires of Salisbury]])*
@@ -242,3 +242,8 @@
 ## Year 494 - The Flight to Salisbury and the Longhouse Hag (Session 048)
 - The knights escaped the Saxon pursuit and sheltered from a thunderstorm in a woodland longhouse. Ælle was still under guard there. The company reached [[Salisbury]] and wintered there, while Ælle’s final custody and ransom remain open.
 - Geraint uncovered a strange chamber, and a search revealed human skins and a noblewoman’s brooch. The party fought Damsel Guinet, and Millicent took the longhouse treasure. Geraint fell into madness during the fight and was restored by friars in the winter. *(Source: [[Session 048 - The Flight to Salisbury and the Longhouse Hag]])*
+
+## Year 495 - Easter Court and the Battle of St. Albans (Session 049)
+- At Easter court in [[Sarum]], Elad blames Uther for delaying the war against the Saxons, and Roderick reports that Lindsey has fallen and Duke Edaris has withdrawn to Sarum. [[Millicent]] offers Ygraine help with her missing son. [[Assterius]] persuades [[King Pellinore]] to join the army.
+- A coerced messenger brings Ælle’s captors an axe and a letter asking them to return the writer’s father’s head. The writer’s identity and the captors’ response remain unknown.
+- The Saxons have seized [[St. Albans]]. Uther’s attempt to take the open gate fails in a trap. Octa meets the royal army in the field at dawn. Drustin is wounded and unhorsed but returns to the fight. The session ends as Octa and Eosa hem in Uther. *(Source: [[Session 049 - Easter Court and the Battle of St. Albans]])*

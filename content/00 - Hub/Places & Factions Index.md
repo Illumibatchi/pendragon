@@ -11,6 +11,7 @@
 - [[Edington]] — Liam's Salisbury manor; extra peasants, abbey, leprosarium, eternal spring, later palisade, sheep herd, and iron mine. *([[Session 029 - Madoc’s Penance, New Manors, and the March|S29]], [[Session 041 - The Feast at Caer Lloyw and the Poisoned Boon|S41]])*
 - [[Coulston]] — Sir Geraint's Salisbury manor; Greek water-nymph mosaics, honey/beeswax, ornamental gardens, cleared wastes, later mellisarium and defensive earthworks/palisade. *([[Session 029 - Madoc’s Penance, New Manors, and the March|S29]], [[Session 041 - The Feast at Caer Lloyw and the Poisoned Boon|S41]])*
 - [[Vagon]] — A settlement with a castellan and manned walls; warned of danger on the roads (“Wolves are about.”). *([[Session 001 - Wolves Are About|S1]], [[Session 002 - Wolves, Hillmen, and the Ogre’s Trail|S2]], [[Session 012 - The Burning of Dunkerton and the Peace of Summerland|S12]])*
+- [[St. Albans]] — Taken by the Saxons in 495. Uther’s failed gate assault gives way to open battle against Octa and Eosa.
 - [[Unknown name - Burning Village]] — Burned village on the road to Vagon; no people found. *([[Session 001 - Wolves Are About|S1]], [[Session 002 - Wolves, Hillmen, and the Ogre’s Trail|S2]])*
 - [[Forest of Gloom]] — Forest with hillmen camp; ogre signs; site of early tragedy. *([[Session 002 - Wolves, Hillmen, and the Ogre’s Trail|S2]])*
 

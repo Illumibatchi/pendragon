@@ -43,4 +43,4 @@ flowchart TB
 **Lineage links:**
 - [[Eosa “the Giant” Horsason]]
 - [[Ælflaed]]
-
+- **(495 / Easter)** — Fights with Octa at [[St. Albans]]. The two Saxon kings are hemming in Uther as the session ends. *(Source: [[Session 049 - Easter Court and the Battle of St. Albans]])*

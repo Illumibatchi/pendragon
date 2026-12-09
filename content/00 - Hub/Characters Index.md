@@ -17,6 +17,7 @@
 ---
 
 ## Royal / Succession figures
+- [[King Pellinore]] — Pursues the Questing Beast and joins the royal army at St. Albans at Assterius’s urging.
 - [[Hlodowig]] — king of the [[Franks]] (aka [[Clovis]]).
 - [[Clovis]] (alias of [[Hlodowig]]) — unifier and conqueror leading the [[Franks]]; researched ahead of the spring 488 Gaul campaign.
 - [[King of Sussex (unknown)]] — ruler referenced in the Sussex/Saxon political context.

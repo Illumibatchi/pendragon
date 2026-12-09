@@ -85,3 +85,4 @@ flowchart TB
 - **(491–492 / Winter)** — Conceives a son, [[Leo (son of Assterius and Aspara)|Leo]], with [[Squire Aspara|Aspara]]. *(Source: [[Session 042 - The Treason Summons at Tintagel and the Missing Heir]])*
 - **(494)** — Lands the last recorded spear strike against Guinet at the longhouse and suspects the recovered treasure is cursed. *(Source: [[Session 048 - The Flight to Salisbury and the Longhouse Hag]])*
 - **(494 / Winter)** — Wulfrun remains and improves, Bronte survives, and a male child is conceived. *(Source: [[Session 048 - The Flight to Salisbury and the Longhouse Hag]])*
+- **(495 / Easter)** — Learns of Lindsey’s fall and Duke Edaris’s withdrawal from Roderick, reads the letter sent to Ælle’s captors, and persuades [[King Pellinore]] to join the war. Fights at [[St. Albans]]. *(Source: [[Session 049 - Easter Court and the Battle of St. Albans]])*

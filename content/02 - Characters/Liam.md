@@ -81,3 +81,4 @@ flowchart TB
 - **(492)** — Questioned at [[Tintagel]] about Merlin, the siege, Jagent, boats, and possible dealings with Cornwall; his false denial of Cornwall-household contact goes poorly. *(Source: [[Session 042 - The Treason Summons at Tintagel and the Missing Heir]])*
 - **(491–492 / Winter)** — Conceives an unnamed male child with [[Damsel Diana]]. *(Source: [[Session 042 - The Treason Summons at Tintagel and the Missing Heir]])*
 - **(494)** — Joins [[King Ælle of Sussex|Ælle]]’s guards at the longhouse and declines his share of the treasure because he feels he does not deserve it. *(Source: [[Session 048 - The Flight to Salisbury and the Longhouse Hag]])*
+- **(495 / Easter)** — Stays to help [[Drustin]] after he is wounded and unhorsed at [[St. Albans]], then clears the immediate encounter with the company. *(Source: [[Session 049 - Easter Court and the Battle of St. Albans]])*

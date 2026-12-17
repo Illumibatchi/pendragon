@@ -1,7 +1,7 @@
-## Where we are now (end of [[Session 049 - Easter Court and the Battle of St. Albans|Session 049]])
+## Where we are now (end of [[Session 050 - The St. Albans Victory and the Poisoned Feast|Session 050]])
 
-At Easter 495, the royal army marched from [[Sarum]] to [[St. Albans]]. Uther’s attempt to seize the open gate failed. Octa led the Saxon army out at dawn, and **Octa and [[Eosa “the Giant” Horsason|Eosa]] are hemming in [[Uther Pendragon|Uther]]** as the session ends. [[King Pellinore]] is fighting with the company. Drustin was wounded and unhorsed, then returned to the fight. The battle’s outcome and the party’s final injuries are unknown.
+**The Great Anarchy has begun.** The royal army defeated the Saxons at [[St. Albans]], but [[Uther Pendragon|Uther]] and [[Count Roderick of Salisbury|Roderick]] died after [[Liam]] poisoned the king’s cup and Uther passed it to Roderick. [[Lady Rosalyn]] also died after people fell ill at the feast. The cause of the wider illness and its connection to the cup remain unresolved.
 
-At Sarum, a coerced messenger brought a battleaxe and a letter asking [[King Ælle of Sussex|Ælle]]’s captors to return the writer’s father’s head. Ælle and Princess Elle appeared on the court map. Ælle was reported absent from the battlefield. His custody, the sender’s identity, and the disposition of the message remain open.
+Liam killed [[King Octa of Nohaut|Octa]] in battle. [[Eosa “the Giant” Horsason|Eosa]] severed Uther’s shield arm and was then knocked unconscious by [[Sir Geraint|Geraint]]. Eosa’s subsequent fate is unknown. The table reports that the Irish invaded during the battle, with no location or force established.
 
-[[Millicent]] offered [[Ygraine]] help with her missing son. Arthur’s whereabouts remain unknown.
+Salisbury’s leadership is open. [[Millicent]] offered to back [[Drustin]] if he sought it. [[Arthur]] remains missing.

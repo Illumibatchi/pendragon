@@ -53,3 +53,4 @@ flowchart TB
 - **(490)** — Shows interest in [[Drustin]] after he tells her a fairy tale, but says he needs her father’s permission; Duke Edaris will only consider him if he improves his rank/status. *(Source: [[Session 032 - Madoc’s Funeral and the Question of Britain’s Crown]])*
 
 - **(491)** — At the [[Caer Lloyw]] feast, multiple rival suitors pursue her, but [[Drustin]] reaches the required Geniality and wins [[Duke Edaris of the March|Duke Edaris]]’s approval; she marries Drustin. *(Source: [[Session 041 - The Feast at Caer Lloyw and the Poisoned Boon]])*
+- **(495)** — Dies after people fall ill at the St. Albans victory feast. Whether her death is connected to the poisoned cup remains unresolved. *(Source: [[Session 050 - The St. Albans Victory and the Poisoned Feast]])*

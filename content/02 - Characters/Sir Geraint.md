@@ -78,3 +78,5 @@ flowchart TB
 - **(494)** — Finds the strange door at the longhouse on first watch, keeps a young noblewoman’s brooch with unidentified arms, and succumbs to madness during the fight with Guinet. [[Millicent]] tackles and disarms him when he tries to leave. *(Source: [[Session 048 - The Flight to Salisbury and the Longhouse Hag]])*
 - **(494 / Winter)** — Wanders the forest prophesying until friars restore him. Cerequus survives and a male child is conceived. *(Source: [[Session 048 - The Flight to Salisbury and the Longhouse Hag]])*
 - **(495 / Easter)** — Sounds out Ulfius and Elad at Easter court. At [[St. Albans]] he rides to help Assterius, stays to help Drustin, and successfully tends Cerequus with First Aid. *(Source: [[Session 049 - Easter Court and the Battle of St. Albans]])*
+- **(495)** — Rides to Millicent’s aid at [[St. Albans]] and knocks the wounded [[Eosa “the Giant” Horsason|Eosa]] unconscious. *(Source: [[Session 050 - The St. Albans Victory and the Poisoned Feast]])*
+- **(495 / Winter)** — His horse Cerequus dies and his unnamed child survives. *(Source: [[Session 050 - The St. Albans Victory and the Poisoned Feast]])*

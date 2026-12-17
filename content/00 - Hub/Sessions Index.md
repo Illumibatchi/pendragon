@@ -50,5 +50,6 @@
 |  47 | 2026-11-18 |          494 | The Capture of Ælle and the Escape from Noviomagus | [[Session 047 - The Capture of Ælle and the Escape from Noviomagus]] |
 |  48 | 2026-11-25 |          494 | The Flight to Salisbury and the Longhouse Hag | [[Session 048 - The Flight to Salisbury and the Longhouse Hag]] |
 |  49 | 2026-12-09 |          495 | Easter Court and the Battle of St. Albans | [[Session 049 - Easter Court and the Battle of St. Albans]] |
+|  50 | 2026-12-16 |          495 | The St. Albans Victory and the Poisoned Feast | [[Session 050 - The St. Albans Victory and the Poisoned Feast]] |
 
 > I’ll maintain this table as we add sessions.

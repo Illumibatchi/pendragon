@@ -44,3 +44,4 @@ flowchart TB
 - [[Eosa “the Giant” Horsason]]
 - [[Ælflaed]]
 - **(495 / Easter)** — Fights with Octa at [[St. Albans]]. The two Saxon kings are hemming in Uther as the session ends. *(Source: [[Session 049 - Easter Court and the Battle of St. Albans]])*
+- **(495)** — Severs Uther’s shield arm at [[St. Albans]]. [[Sir Geraint|Geraint]] knocks him unconscious. His fate after the battle remains unknown. *(Source: [[Session 050 - The St. Albans Victory and the Poisoned Feast]])*

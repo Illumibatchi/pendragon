@@ -39,3 +39,4 @@ flowchart TB
 
 - **(491)** — Liam seeks her father in [[Summerland]] / the [[Mendip Hills]]. Her father is a druid who blesses the union only if Liam accepts a boon to poison [[Uther Pendragon|Uther]] with black liquid. Diana agrees; the marriage is not yet recorded as complete, and the courtship is revealed as a honeypot / “case red” thread. *(Source: [[Session 041 - The Feast at Caer Lloyw and the Poisoned Boon]])*
 - **(491–492 / Winter)** — Conceives an unnamed male child with [[Liam]], though their marriage is still not recorded as complete. *(Source: [[Session 042 - The Treason Summons at Tintagel and the Missing Heir]])*
+- **(495)** — At the St. Albans victory feast, tells [[Liam]] she is packing and holds him to their agreement after he says his wounds prevented him from fulfilling it. Her subsequent plans remain open. *(Source: [[Session 050 - The St. Albans Victory and the Poisoned Feast]])*

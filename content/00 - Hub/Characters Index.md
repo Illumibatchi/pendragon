@@ -21,7 +21,7 @@
 - [[Hlodowig]] — king of the [[Franks]] (aka [[Clovis]]).
 - [[Clovis]] (alias of [[Hlodowig]]) — unifier and conqueror leading the [[Franks]]; researched ahead of the spring 488 Gaul campaign.
 - [[King of Sussex (unknown)]] — ruler referenced in the Sussex/Saxon political context.
-- [[Uther Pendragon]] - inherits Logres; volatile conqueror; central driver of war and terror; his desire for Ygraine drives the siege of Exeter.
+- [[Uther Pendragon]] — Succeeds Aurelius, leads Logres to victory at St. Albans, and dies at the victory feast in 495.
 - [[Prince Uther]] — ruler of the parallel Britain revealed in Session 023.
 - [[Aurelius]] - slain High King (Bedegraine betrayal); unity figure whose death fractures the realm.
 - [[Sir Madoc]] - legitimized bastard son of Uther; married to [[Millicent]]; father of [[Meredith (daughter of Madoc and Millicent)|Meredith]]; died from Lincoln wounds and was buried at [[Stonehenge]].
@@ -31,7 +31,7 @@
 - [[Syagrius]] — Gallo-Roman ruler in [[Gaul]] who appeals to Uther for aid against the [[Franks]].
 
 ## Salisbury / Logres lords and power-brokers
-- [[Count Roderick of Salisbury]] - liege of early campaign; pursuing marriage alliances.
+- [[Count Roderick of Salisbury]] — The company’s Salisbury liege. Dies at the St. Albans victory feast in 495.
 - [[War Baron Ulfius]] - major war figure present at Bedegraine; involved in placing [[Ygraine]]’s daughters away from Uther’s household.
 - [[Bruce]] - Roderick's unsettling agent/analyst; interrogates Drustin about witch-deals and is also named as a lead tied to Sir Madoc’s February kidnapping-by-boat (policed moustache; spiky leather armor).
 - [[Sir Brastias]] — Uther’s chief bodyguard and trusted advisor; acquitted the player knights at Uther’s order but remains convinced they are aligned with Merlin after the Exmoor confrontation.
@@ -42,6 +42,7 @@
 ## Knights / commanders (non-player)
 - [[Sir Rolf]] — knight at the Jagent siege; helped Millicent at the bridge and Liam near the drain.
 - [[Sir Elad]] — marshal sent by [[Count Roderick of Salisbury|Roderick]] to advise the accused knights at Tintagel.
+- [[Sir Bertilak]] — Knight who heals Millicent at St. Albans. Husband of Lady Elavane.
 - [[Sir Corton]] — knight present at the Sarum feast; amused by Blaine’s lack of progress.
 - [[Sir Jerem]] - castellan of Duplain; early mission leader.
 - [[Sir Blaine]] - steward of Levcomagus; implicated in the fairy dragon "gift."
@@ -64,12 +65,13 @@
 ## Ladies / marriage prospects / courts
 - [[Lady Dilwen]] — court lady who pursues an intoxicated [[Sir Madoc]] at the Sarum feast.
 - [[Lady Eadburh of the Vale]] — Saxon lady at the Sarum feast; possible wife of [[War Baron Ulfius]].
+- [[Lady Elavane]] — Sir Bertilak’s wife. Makes his healing potions, according to Bertilak.
 - [[Damsel Diana]] — messenger from [[Lady Wells]] and Somerset/Summerland courtship target for [[Liam]]; her druid father conditions the union on Liam poisoning [[Uther Pendragon|Uther]], revealing a honeypot / “case red” thread.
 - [[Lady Ellen of Winchbank]] - unconventional heiress; ward of the crown; promised to Roderick.
 - [[Lady Rachel of Carbonog]] - healer; pagan-leaning methods; repeatedly saves PCs.
 - [[Damsel Ella of Caer Ergyng]] — Rachel’s lady-in-waiting; seventh daughter of the Lord of [[Glevum]]; wooed by [[Liam]] at Geraint and Rachel’s wedding feast.
 - [[Duchess of Silchester]] - host at Silchester during levy absence.
-- [[Lady Rosalyn]] - Duke of the March's daughter; generous and merciful; now married to [[Drustin]] after the Caer Lloyw feast.
+- [[Lady Rosalyn]] — Duke of the March’s daughter and Drustin’s wife. Dies after people fall ill at the St. Albans victory feast.
 - [[Lady Llylla (Shisha)]] - wealthy and beautiful; infamous cruelty to servants.
 - [[Lady Triamors]] - heiress of Lickeyend; introduced by Dubricus.
 - [[Lady Rhianneth]] - Sir Marius' wife; manipulative; corrected source of Madoc's prior scandal and possible child.
@@ -120,6 +122,7 @@
 - [[King Ælle of Sussex]] — South Saxon king who takes [[Pevensey]] while Uther is occupied in Cornwall.
 - [[Cissa]] — Ælle’s son, bringing continental German reinforcements.
 - [[Eosa “the Giant” Horsason]] - King of the Deira Saxons; ransom/torque; York parley.
+- [[King Octa of Nohaut]] — Northern Saxon king. Liam kills him at St. Albans.
 - [[King Wihtlaeg of the Angles]] — child King of the Angles captured alive at [[Peterborough]] after [[Sir Madoc]] chose mercy.
 - [[Ælflaed]] - Eosa's daughter; magical slippers; Wilderspool mission.
 - [[Rori of Newark]] — castellan; allies against Eosa's warband.

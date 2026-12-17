@@ -1,4 +1,4 @@
-> A campaign recap linking the major arcs, mysteries, and political shifts. Updated through **Session 049**.
+> A campaign recap linking the major arcs, mysteries, and political shifts. Updated through **Session 050**.
 
 ## Year 480 - The early days: squires of Salisbury (Sessions 000-002)
 - The campaign opens in the **Uther Period** with a group of squires serving the household knights of **[[Count Roderick of Salisbury]]**. *(See: [[Session 000 - The Young Squires of Salisbury]])*
@@ -247,3 +247,8 @@
 - At Easter court in [[Sarum]], Elad blames Uther for delaying the war against the Saxons, and Roderick reports that Lindsey has fallen and Duke Edaris has withdrawn to Sarum. [[Millicent]] offers Ygraine help with her missing son. [[Assterius]] persuades [[King Pellinore]] to join the army.
 - A coerced messenger brings Ælle’s captors an axe and a letter asking them to return the writer’s father’s head. The writer’s identity and the captors’ response remain unknown.
 - The Saxons have seized [[St. Albans]]. Uther’s attempt to take the open gate fails in a trap. Octa meets the royal army in the field at dawn. Drustin is wounded and unhorsed but returns to the fight. The session ends as Octa and Eosa hem in Uther. *(Source: [[Session 049 - Easter Court and the Battle of St. Albans]])*
+
+## Year 495 - The St. Albans Victory and the Poisoned Feast (Session 050)
+- The royal army defeats the Saxons. Liam kills [[King Octa of Nohaut|Octa]]. [[Eosa “the Giant” Horsason|Eosa]] cuts off Uther’s shield arm before Geraint knocks him unconscious. Liam’s first attempt to poison Uther fails on the battlefield.
+- At the victory feast, Liam poisons Uther’s cup and Uther passes it to Roderick. Uther and Roderick die. [[Lady Rosalyn]] also dies after feasters fall ill. Whether the poisoned cup caused the wider illness remains unresolved.
+- The Great Anarchy begins. An Irish invasion is reported, and Millicent offers her support if Drustin seeks leadership of Salisbury. *(Source: [[Session 050 - The St. Albans Victory and the Poisoned Feast]])*

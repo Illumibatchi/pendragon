@@ -80,3 +80,4 @@ flowchart TB
 - **(495 / Easter)** — Sounds out Ulfius and Elad at Easter court. At [[St. Albans]] he rides to help Assterius, stays to help Drustin, and successfully tends Cerequus with First Aid. *(Source: [[Session 049 - Easter Court and the Battle of St. Albans]])*
 - **(495)** — Rides to Millicent’s aid at [[St. Albans]] and knocks the wounded [[Eosa “the Giant” Horsason|Eosa]] unconscious. *(Source: [[Session 050 - The St. Albans Victory and the Poisoned Feast]])*
 - **(495 / Winter)** — His horse Cerequus dies and his unnamed child survives. *(Source: [[Session 050 - The St. Albans Victory and the Poisoned Feast]])*
+- **(496)** — Pledges £20 for Sarum’s walls. Buys a stolen frost-colored horse identified as Sir Blains’s, with sealed correspondence in its saddlebags. Needs a chirurgeon before midnight after the Medway ambush. *(Source: [[Session 051 - The Walls of Sarum and the Medway Ambush]])*

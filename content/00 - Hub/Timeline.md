@@ -203,3 +203,8 @@
 - **(495):** At [[St. Albans]], [[Liam]] kills [[King Octa of Nohaut|Octa]]. [[Eosa “the Giant” Horsason|Eosa]] severs Uther’s shield arm, and [[Sir Geraint|Geraint]] knocks Eosa unconscious. The royal host wins the battle. An Irish invasion is reported during the fighting. *(Source: [[Session 050 - The St. Albans Victory and the Poisoned Feast]])*
 - **(495):** Liam poisons Uther’s cup at the victory feast. Uther passes it to [[Count Roderick of Salisbury|Roderick]]. Uther and Roderick die, and [[Lady Rosalyn]] dies after people fall ill at the feast. The Great Anarchy begins. *(Source: [[Session 050 - The St. Albans Victory and the Poisoned Feast]])*
 - **(495 / Winter):** Drustin’s son Lucas and Geraint’s horse Cerequus die on winter survival rolls. Millicent offers to support Drustin if he seeks Salisbury’s leadership. *(Source: [[Session 050 - The St. Albans Victory and the Poisoned Feast]])*
+
+## 496
+- Countess Ellen is to hold Salisbury in trust for Robert. Cai names the lords of Woodhouse and Ebble as disloyal. The knights pledge £100 toward Sarum’s walls. *(Source: [[Session 051 - The Walls of Sarum and the Medway Ambush]])*
+- Ulfius’s courier announces that the Collegium will meet at Silchester. Brastias reports failing to draw the sword at St. Paul’s in London. *(Source: [[Session 051 - The Walls of Sarum and the Medway Ambush]])*
+- Fomorians attack the agreed rendezvous for Ælle’s ransom at the Medway. The company seeks a chirurgeon in Kent for Geraint and Drustin. *(Source: [[Session 051 - The Walls of Sarum and the Medway Ambush]])*

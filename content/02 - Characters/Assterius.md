@@ -88,3 +88,4 @@ flowchart TB
 - **(495 / Easter)** — Learns of Lindsey’s fall and Duke Edaris’s withdrawal from Roderick, reads the letter sent to Ælle’s captors, and persuades [[King Pellinore]] to join the war. Fights at [[St. Albans]]. *(Source: [[Session 049 - Easter Court and the Battle of St. Albans]])*
 - **(495)** — Distracts [[King Octa of Nohaut|Octa]] in passing at [[St. Albans]], as Liam delivers the fatal sword stroke. *(Source: [[Session 050 - The St. Albans Victory and the Poisoned Feast]])*
 - **(495 / Winter)** — Asperius and Bronte survive, and a daughter is conceived. The roll does not name her mother. *(Source: [[Session 050 - The St. Albans Victory and the Poisoned Feast]])*
+- **(496)** — Pledges £30 for Sarum’s walls and hires mercenaries for the Medway rendezvous. *(Source: [[Session 051 - The Walls of Sarum and the Medway Ambush]])*

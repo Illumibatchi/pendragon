@@ -1,4 +1,4 @@
-> A campaign recap linking the major arcs, mysteries, and political shifts. Updated through **Session 050**.
+> A campaign recap linking the major arcs, mysteries, and political shifts. Updated through **Session 051**.
 
 ## Year 480 - The early days: squires of Salisbury (Sessions 000-002)
 - The campaign opens in the **Uther Period** with a group of squires serving the household knights of **[[Count Roderick of Salisbury]]**. *(See: [[Session 000 - The Young Squires of Salisbury]])*
@@ -252,3 +252,7 @@
 - The royal army defeats the Saxons. Liam kills [[King Octa of Nohaut|Octa]]. [[Eosa “the Giant” Horsason|Eosa]] cuts off Uther’s shield arm before Geraint knocks him unconscious. Liam’s first attempt to poison Uther fails on the battlefield.
 - At the victory feast, Liam poisons Uther’s cup and Uther passes it to Roderick. Uther and Roderick die. [[Lady Rosalyn]] also dies after feasters fall ill. Whether the poisoned cup caused the wider illness remains unresolved.
 - The Great Anarchy begins. An Irish invasion is reported, and Millicent offers her support if Drustin seeks leadership of Salisbury. *(Source: [[Session 050 - The St. Albans Victory and the Poisoned Feast]])*
+
+## Year 496 - The Walls of Sarum and the Medway Ambush (Session 051)
+- Countess Ellen is to hold Salisbury for Robert. The knights pledge £100 for Sarum’s walls, and Aescwine of Essex offers protection in return for tribute. Ulfius calls the Collegium to Silchester while Brastias reports the Sword in the Stone at St. Paul’s.
+- The company agrees to ransom Ælle at the Medway. Fomorians attack the rendezvous and the exchange is not recorded. Drustin and Geraint need a chirurgeon before midnight. The company seeks help in Kent. *(Source: [[Session 051 - The Walls of Sarum and the Medway Ambush]])*

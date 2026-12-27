@@ -1,7 +1,7 @@
-## Where we are now (end of [[Session 050 - The St. Albans Victory and the Poisoned Feast|Session 050]])
+## Where we are now (end of [[Session 051 - The Walls of Sarum and the Medway Ambush|Session 051]])
 
-**The Great Anarchy has begun.** The royal army defeated the Saxons at [[St. Albans]], but [[Uther Pendragon|Uther]] and [[Count Roderick of Salisbury|Roderick]] died after [[Liam]] poisoned the king’s cup and Uther passed it to Roderick. [[Lady Rosalyn]] also died after people fell ill at the feast. The cause of the wider illness and its connection to the cup remain unresolved.
+Four-armed Fomorians attacked the rendezvous at the [[River Medway|Medway]] where the company had agreed to ransom [[King Ælle of Sussex|Ælle]] to [[Kinniarc of Wodin]]. No Wodinists appeared, and no payment or transfer was recorded. Ælle suspects the attackers are Dagonites. **Geraint and Drustin need a chirurgeon before midnight.** The company heads into Kent for help, with the next scene set at a hut.
 
-Liam killed [[King Octa of Nohaut|Octa]] in battle. [[Eosa “the Giant” Horsason|Eosa]] severed Uther’s shield arm and was then knocked unconscious by [[Sir Geraint|Geraint]]. Eosa’s subsequent fate is unknown. The table reports that the Irish invaded during the battle, with no location or force established.
+[[Lady Ellen of Winchbank|Countess Ellen]] is to hold Salisbury in trust for Robert. The lords of Woodhouse and Ebble are disloyal. The knights pledged £100 toward Sarum’s walls. [[Prince Aescwine of Essex|Aescwine]]’s tribute offer remains open.
 
-Salisbury’s leadership is open. [[Millicent]] offered to back [[Drustin]] if he sought it. [[Arthur]] remains missing.
+The Collegium is due to meet at [[Silchester]], and Brastias reports a sword in the stone at [[St. Paul’s Cathedral]] in London. [[Arthur]] remains missing. Cai confirmed that Liam’s poison killed Uther and Roderick. The cause of the wider feast illness remains unresolved.

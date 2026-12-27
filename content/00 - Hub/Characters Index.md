@@ -120,6 +120,8 @@
 
 ## Saxons / northern war figures
 - [[King Ælle of Sussex]] — South Saxon king who takes [[Pevensey]] while Uther is occupied in Cornwall.
+- [[Prince Aescwine of Essex]] — Offers Salisbury peace and protection in return for tribute.
+- [[Kinniarc of Wodin]] — Arranges a meeting in Kent to ransom Ælle.
 - [[Cissa]] — Ælle’s son, bringing continental German reinforcements.
 - [[Eosa “the Giant” Horsason]] - King of the Deira Saxons; ransom/torque; York parley.
 - [[King Octa of Nohaut]] — Northern Saxon king. Liam kills him at St. Albans.

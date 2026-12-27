@@ -49,3 +49,4 @@ flowchart TB
 - [[Baron of Winchbank]]
 - [[Lady Ellen of Winchbank]]
 - [[Count Roderick of Salisbury]]
+- **(496)** — The table identifies Countess Ellen as holding Salisbury in trust for heir Robert. The lords of Woodhouse and Ebble are named as disloyal. The knights pledge £100 toward Sarum’s walls. *(Source: [[Session 051 - The Walls of Sarum and the Medway Ambush]])*

@@ -51,5 +51,6 @@
 |  48 | 2026-11-25 |          494 | The Flight to Salisbury and the Longhouse Hag | [[Session 048 - The Flight to Salisbury and the Longhouse Hag]] |
 |  49 | 2026-12-09 |          495 | Easter Court and the Battle of St. Albans | [[Session 049 - Easter Court and the Battle of St. Albans]] |
 |  50 | 2026-12-16 |          495 | The St. Albans Victory and the Poisoned Feast | [[Session 050 - The St. Albans Victory and the Poisoned Feast]] |
+|  51 | 2026-12-23 |          496 | The Walls of Sarum and the Medway Ambush | [[Session 051 - The Walls of Sarum and the Medway Ambush]] |
 
 > I’ll maintain this table as we add sessions.
